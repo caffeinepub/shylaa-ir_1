@@ -1,0 +1,19 @@
+{
+  "backend/main.mo": "Defines an empty Motoko actor with no methods or state.",
+  "feature_evidence.json": "Lists feature evidence mapping features to related source files, components, tests, and confidence metadata.",
+  "frontend-file-summaries.txt": "Provides prewritten one‑sentence summaries for all major frontend files.",
+  "frontend/index.css": "Global Tailwind-based styles defining custom OKLCH color variables for light and dark themes.",
+  "frontend/index.html": "Main HTML entry point configuring PWA metadata, icons, and bootstrapping the React app.",
+  "frontend/public/manifest.webmanifest": "PWA manifest describing app metadata, colors, and icons for installation.",
+  "frontend/public/sw.js": "Service worker implementing app‑shell caching and network-first handling for external content.",
+  "frontend/src/App.tsx": "Root React component wiring AppShell with WebWrapper and managing loading/error state.",
+  "frontend/src/components/AppShell.tsx": "Layout shell with top bar, loading indicators, footer, and theming integration.",
+  "frontend/src/components/WebWrapper.tsx": "Iframe wrapper providing navigation controls, timeout handling, and fallback UI for blocked embedding.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages an authenticated or anonymous backend actor based on identity state.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context and hooks for managing Internet Identity login, state persistence, and identity lifecycle.",
+  "frontend/src/index.css": "Defines Tailwind base layers and extensive OKLCH CSS variables for light and dark themes, applying global background, text, and border styles.",
+  "frontend/src/main.tsx": "Bootstraps the React app with React Query and an Internet Identity provider, then renders the App component.",
+  "frontend/src/pwa/registerServiceWorker.ts": "Registers the service worker on window load and logs registration success or failure.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom theme colors mapped to CSS variables, extended utilities, plugins, and animations.",
+  "project_state.json": "Stores project metadata, requirements, feature descriptions, and PWA-related asset needs for the shylaa.ir app project."
+}

@@ -1,0 +1,12 @@
+{
+  "frontend/src/App.tsx": "Main application component that orchestrates the AppShell and WebWrapper, managing loading and error states for the embedded site.",
+  "frontend/src/components/AppShell.tsx": "Layout component providing the top app bar with branding, loading indicators, and footer with attribution link.",
+  "frontend/src/components/WebWrapper.tsx": "Iframe-based web wrapper component with navigation controls (back/forward/reload/open-in-tab), loading timeout detection, and fallback UI for blocked embedding, now with properly initialized useRef hook.",
+  "frontend/src/pwa/registerServiceWorker.ts": "Helper function to register the service worker for PWA installability support.",
+  "frontend/public/sw.js": "Service worker implementing cache-first strategy for app shell and network-first for embedded content.",
+  "frontend/public/manifest.webmanifest": "Web app manifest defining PWA metadata, icons, theme colors, and display mode for installability.",
+  "frontend/src/index.css": "Global styles with emerald/green OKLCH color system for both light and dark modes, avoiding blue/purple palette.",
+  "frontend/index.html": "HTML entry point with PWA meta tags, manifest link, and theme color configuration.",
+  "frontend/src/main.tsx": "Application entry point that registers the service worker and renders the app with required providers.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom shadows and font families while maintaining OKLCH color tokens."
+}

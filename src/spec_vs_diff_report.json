@@ -1,0 +1,79 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-11T09:26:39.887Z",
+  "summary": "Core app shell + iframe-based wrapper and PWA manifest/service worker files were added, along with a theme via Tailwind CSS variables. However, required PWA icon assets are not present in the diff, service worker registration does not appear wired into the app entry point, and additional Internet Identity/auth actor infrastructure was added despite being a stated non-goal.",
+  "missing_requirements": [
+    {
+      "id": "REQ-3",
+      "requirement": "Provide required installable PWA icons (192x192, 512x512, and 512x512 maskable) referenced by the manifest.",
+      "reason": "The manifest references icon files under /assets/generated/, but no corresponding image files are included in the added files list.",
+      "evidence": [
+        "frontend/public/manifest.webmanifest"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "requirement": "Register the service worker from the app so installability checks pass where supported (basic registration if supported by the template).",
+      "reason": "A helper exists (registerServiceWorker.ts) and sw.js is added, but the shown frontend/src/main.tsx does not import or call registerServiceWorker().",
+      "evidence": [
+        "frontend/src/pwa/registerServiceWorker.ts",
+        "frontend/public/sw.js",
+        "frontend/src/main.tsx"
+      ]
+    },
+    {
+      "id": "REQ-1",
+      "requirement": "Provide app-provided Back/Forward controls for navigation within the embedded site.",
+      "reason": "The WebWrapper sets canGoBack/canGoForward to false and (in the shown portion) does not show any logic that could ever set them true; if the UI disables the buttons based on these flags, Back/Forward may be permanently unusable. The file is truncated, so this cannot be fully confirmed.",
+      "evidence": [
+        "frontend/src/components/WebWrapper.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Internet Identity authentication context/provider and authenticated/anonymous actor creation via useActor/useInternetIdentity.",
+      "reason": "The BuildRequest explicitly listed adding authentication as a non-goal; no requirements ask for login/identity management.",
+      "evidence": [
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/main.tsx"
+      ]
+    },
+    {
+      "description": "Backend canister stub (actor {}) added without any requested backend functionality.",
+      "reason": "All requirements are frontend/PWA/web-wrapper oriented; no backend features were requested.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "description": "Footer attribution/link to caffeine.ai added to the app shell.",
+      "reason": "Not mentioned in requirements or acceptance criteria for the app shell.",
+      "evidence": [
+        "frontend/src/components/AppShell.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/public/manifest.webmanifest",
+    "frontend/public/sw.js",
+    "frontend/src/App.tsx",
+    "frontend/src/components/AppShell.tsx",
+    "frontend/src/components/WebWrapper.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pwa/registerServiceWorker.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

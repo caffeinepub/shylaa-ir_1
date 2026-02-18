@@ -1,0 +1,87 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-responsive-single-page-web-application-that-presents-the-shylaa-ir-website-inside-the-app-ui-web-wrapper-mode-including-an-address-safe-navigation-experience-back-forward-reload-open-in-new-tab-while-keeping-users-inside-the-app",
+      "featureTitle": "Create a responsive single-page web application that presents the shylaa.ir website inside the app UI (web-wrapper mode), including an address-safe navigation experience (back/forward, reload, open in new tab) while keeping users inside the app.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/WebWrapper.tsx",
+        "frontend/src/main.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-simple-home-shell-around-the-embedded-site-top-app-bar-with-the-domain-label-shylaa-ir-navigation-controls-and-a-loading-indicator-while-the-embedded-content-loads",
+      "featureTitle": "Add a simple home shell around the embedded site: top app bar with the domain label (shylaa.ir), navigation controls, and a loading indicator while the embedded content loads.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/AppShell.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-enable-installability-by-adding-pwa-essentials-manifest-icons-and-basic-service-worker-registration-if-supported-by-the-template-so-the-web-app-can-be-installed-to-a-device-home-screen-as-an-app-like-experience",
+      "featureTitle": "Enable installability by adding PWA essentials (manifest, icons, and basic service worker registration if supported by the template) so the web app can be installed to a device home screen as an app-like experience.",
+      "files": [
+        "frontend/index.html",
+        "frontend/public/manifest.webmanifest",
+        "frontend/public/sw.js",
+        "frontend/src/main.tsx",
+        "frontend/src/pwa/registerServiceWorker.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-coherent-visual-theme-for-the-app-shell-colors-typography-spacing-and-component-styling-and-apply-it-consistently-across-the-header-buttons-and-empty-error-states-avoid-blue-purple-as-the-primary-palette",
+      "featureTitle": "Implement a coherent visual theme for the app shell (colors, typography, spacing, and component styling) and apply it consistently across the header, buttons, and empty/error states (avoid blue/purple as the primary palette).",
+      "files": [
+        "frontend/src/components/AppShell.tsx",
+        "frontend/src/components/WebWrapper.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

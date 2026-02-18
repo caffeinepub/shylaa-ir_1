@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "تبدیل وب‌سایت shylaa.ir به یک اپلیکیشن (ارائه ظاهر و محتوای سایت در قالب اپ قابل استفاده و واکنش‌گرا).",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- App icon, minimal glyph/logo style (app-icon.dim_512x512.png)\n- App icon, minimal glyph/logo style (app-icon.dim_192x192.png)\n- PWA maskable icon, minimal glyph/logo style (app-icon-maskable.dim_512x512.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-single-page-web-application-that-presents-the-shylaa-ir-website-inside-the-app-ui-web-wrapper-mode-including-an-address-safe-navigation-experience-back-forward-reload-open-in-new-tab-while-keeping-users-inside-the-app",
+      "title": "Create a responsive single-page web application that presents the shylaa.ir website inside the app UI (web-wrapper mode), including an address-safe navigation experience (back/forward, reload, open in new tab) while keeping users inside the app.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-simple-home-shell-around-the-embedded-site-top-app-bar-with-the-domain-label-shylaa-ir-navigation-controls-and-a-loading-indicator-while-the-embedded-content-loads",
+      "title": "Add a simple home shell around the embedded site: top app bar with the domain label (shylaa.ir), navigation controls, and a loading indicator while the embedded content loads.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-enable-installability-by-adding-pwa-essentials-manifest-icons-and-basic-service-worker-registration-if-supported-by-the-template-so-the-web-app-can-be-installed-to-a-device-home-screen-as-an-app-like-experience",
+      "title": "Enable installability by adding PWA essentials (manifest, icons, and basic service worker registration if supported by the template) so the web app can be installed to a device home screen as an app-like experience.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-coherent-visual-theme-for-the-app-shell-colors-typography-spacing-and-component-styling-and-apply-it-consistently-across-the-header-buttons-and-empty-error-states-avoid-blue-purple-as-the-primary-palette",
+      "title": "Implement a coherent visual theme for the app shell (colors, typography, spacing, and component styling) and apply it consistently across the header, buttons, and empty/error states (avoid blue/purple as the primary palette).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "تبدیل سایت shylaa.ir به اپلیکیشن (نمایش/ارائه محتوای سایت در قالب اپ با رابط کاربری واکنش‌گرا).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "shylaa.ir",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,92 @@
+{
+  "kind": "build_request",
+  "title": "Convert shylaa.ir into a responsive Internet Computer web app",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a responsive single-page web application that presents the shylaa.ir website inside the app UI (web-wrapper mode), including an address-safe navigation experience (back/forward, reload, open in new tab) while keeping users inside the app.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "shylaa.ir این سایت رو به اپلیکیشن تبدیل کن"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The app loads and displays https://shylaa.ir within an in-app container (e.g., iframe/web wrapper) on desktop and mobile breakpoints.",
+        "Users can navigate within the embedded site and use app-provided Back/Forward/Reload controls without leaving the app.",
+        "A visible fallback message is shown if the site cannot be embedded due to browser security headers (e.g., X-Frame-Options/CSP), including a button to open https://shylaa.ir in a new tab."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add a simple home shell around the embedded site: top app bar with the domain label (shylaa.ir), navigation controls, and a loading indicator while the embedded content loads.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "shylaa.ir این سایت رو به اپلیکیشن تبدیل کن"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A top bar is present and remains usable on mobile (responsive layout).",
+        "A loading state is displayed until the embedded site signals it has loaded (or until a timeout triggers a helpful message)."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Enable installability by adding PWA essentials (manifest, icons, and basic service worker registration if supported by the template) so the web app can be installed to a device home screen as an app-like experience.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "این سایت رو به اپلیکیشن تبدیل کن"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The app includes a valid web app manifest with name, short_name, start_url, display mode, theme/background colors, and icons.",
+        "At least one installable icon size (e.g., 192x192 and 512x512) is provided and referenced in the manifest.",
+        "When opened on supported browsers, the app meets basic PWA installability checks (manifest present and icons load)."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Implement a coherent visual theme for the app shell (colors, typography, spacing, and component styling) and apply it consistently across the header, buttons, and empty/error states (avoid blue/purple as the primary palette).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The app shell uses a consistent, intentional theme (primary/secondary/neutral colors, typography scale, spacing).",
+        "All UI controls (buttons, header, loading/empty states) follow the same theme.",
+        "Primary palette is not blue/purple unless explicitly required later."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for any user-facing text in the application UI.",
+    "Do not edit files under frontend/src/components/ui or other immutable paths specified by the platform; compose those components instead."
+  ],
+  "nonGoals": [
+    "Rebuilding the full shylaa.ir site natively (copying all pages/content into custom React routes) unless explicitly requested later.",
+    "Adding user authentication or admin/content-management features.",
+    "Integrating third-party mobile wrappers (e.g., React Native, Capacitor) to produce Android/iOS binaries."
+  ],
+  "imageRequirements": {
+    "required": [
+      "App icon, minimal glyph/logo style (app-icon.dim_512x512.png)",
+      "App icon, minimal glyph/logo style (app-icon.dim_192x192.png)",
+      "PWA maskable icon, minimal glyph/logo style (app-icon-maskable.dim_512x512.png)"
+    ],
+    "edits": []
+  }
+}
